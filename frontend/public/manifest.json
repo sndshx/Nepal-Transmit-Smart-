@@ -1,0 +1,9 @@
+{
+  "name": "Nepal Transit Smart",
+  "short_name": "NepalTransit",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF8F0",
+  "theme_color": "#DC143C",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

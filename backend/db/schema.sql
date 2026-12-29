@@ -1,0 +1,1 @@
+﻿-- Planned tables: users, operators, drivers, stops, routes, route_stops, vehicles, trips, bookings, tickets, wallets, transactions, complaints, sos_alerts, announcements, notifications, audit_logs, fare_policies, permissions.

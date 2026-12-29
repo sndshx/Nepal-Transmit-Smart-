@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 48" role="img" aria-label="Himalayan prayer flags">
+  <path d="M0 6 Q200 18 400 6" fill="none" stroke="#94A3B8" stroke-width="1.5"/>
+  <rect x="16" y="8" width="30" height="32" rx="2" fill="#2563EB"/>
+  <rect x="56" y="10" width="30" height="32" rx="2" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="96" y="12" width="30" height="32" rx="2" fill="#DC2626"/>
+  <rect x="136" y="13" width="30" height="32" rx="2" fill="#16A34A"/>
+  <rect x="176" y="14" width="30" height="32" rx="2" fill="#FACC15"/>
+  <rect x="216" y="13" width="30" height="32" rx="2" fill="#2563EB"/>
+  <rect x="256" y="12" width="30" height="32" rx="2" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="296" y="10" width="30" height="32" rx="2" fill="#DC2626"/>
+  <rect x="336" y="8" width="30" height="32" rx="2" fill="#16A34A"/>
+  <rect x="372" y="7" width="22" height="30" rx="2" fill="#FACC15"/>
+</svg>

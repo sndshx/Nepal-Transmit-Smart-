@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 88" role="img" aria-label="Nepali truck-art city bus">
+  <path d="M10 62V23q0-8 8-8h114q14 0 20 14l6 15v18z" fill="#DC143C" stroke="#0B1220" stroke-width="2.5" stroke-linejoin="round"/>
+  <g fill="#E0F2FE" stroke="#0B1220" stroke-width="1.8">
+    <rect x="24" y="23" width="22" height="16" rx="2"/>
+    <rect x="52" y="23" width="22" height="16" rx="2"/>
+    <rect x="80" y="23" width="22" height="16" rx="2"/>
+    <rect x="108" y="23" width="22" height="16" rx="2"/>
+    <path d="M136 23h12l8 16h-20z"/>
+  </g>
+  <path d="M10 48h148" stroke="#F4A300" stroke-width="4.5"/>
+  <path d="M10 54h148" stroke="#FFF8F0" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <path d="M62 11l5-4 5 4 5-4 5 4" stroke="#F4A300" stroke-width="2.2" fill="none"/>
+  <circle cx="42" cy="64" r="10.5" fill="#1E293B"/>
+  <circle cx="42" cy="64" r="4.5" fill="#F4A300"/>
+  <circle cx="122" cy="64" r="10.5" fill="#1E293B"/>
+  <circle cx="122" cy="64" r="4.5" fill="#F4A300"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 110 136" role="img" aria-label="Flag of Nepal">
+  <path d="M6 4v128h0L100 76H46L100 4z" fill="#DC143C" stroke="#003893" stroke-width="6" stroke-linejoin="round"/>
+  <g fill="#FFFFFF">
+    <circle cx="27" cy="40" r="7.5"/>
+    <path d="M18 34a9 9 0 0 1 18 0z" fill="#DC143C"/>
+    <circle cx="27" cy="104" r="12"/>
+    <polygon points="27,87 29.6,93 24.4,93"/>
+    <polygon points="27,121 29.6,115 24.4,115"/>
+    <polygon points="10,104 16,106.6 16,101.4"/>
+    <polygon points="44,104 38,106.6 38,101.4"/>
+  </g>
+</svg>

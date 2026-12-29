@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Himalayan mountains silhouette">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#003893" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#DC143C" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="peak" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#64748B"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="url(#sky)"/>
+  <path d="M0 320 L0 220 L110 135 L210 195 L340 85 L455 180 L570 60 L690 175 L820 95 L940 185 L1070 115 L1200 205 L1200 320 Z" fill="#1E293B" opacity="0.22"/>
+  <path d="M0 320 L0 245 L140 155 L260 220 L400 105 L530 205 L660 75 L790 195 L920 120 L1050 210 L1140 150 L1200 210 L1200 320 Z" fill="#0F172A" opacity="0.35"/>
+  <path d="M340 85 L378 118 L355 126 L334 114 L310 128 Z" fill="url(#peak)"/>
+  <path d="M570 60 L615 104 L588 112 L566 96 L538 112 Z" fill="url(#peak)"/>
+  <path d="M660 75 L704 116 L678 124 L656 108 L628 122 Z" fill="url(#peak)"/>
+  <path d="M820 95 L856 130 L832 136 L812 124 L792 135 Z" fill="url(#peak)"/>
+  <circle cx="980" cy="72" r="28" fill="#F4A300" opacity="0.85"/>
+</svg>

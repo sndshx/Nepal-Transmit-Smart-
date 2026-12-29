@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-tap-highlight-color: transparent; }
+  html.dark { background-color: #050814; color-scheme: dark; }
+  body { @apply bg-paper font-sans text-slate-800 antialiased transition-colors duration-300; font-family: 'Raleway', 'Noto Sans Devanagari', sans-serif; }
+  .dark body { @apply bg-navy text-slate-100; }
+  button, input, select, textarea, table { font-family: inherit; }
+  h1, h2, h3, h4 { @apply font-sans; }
+  :focus-visible { @apply outline-none ring-2 ring-secondary ring-offset-2 ring-offset-paper; }
+  .dark :focus-visible { @apply ring-accent ring-offset-navy; }
+  ::selection { @apply bg-primary/20; }
+}
+
+@layer components {
+  .card { @apply rounded-2xl border border-black/5 bg-white shadow-soft transition-colors dark:border-white/5 dark:bg-navy-800; }
+  .page-title { @apply text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-3xl; }
+  .subtle { @apply text-sm text-slate-500 dark:text-slate-400; }
+  .skeleton { @apply relative overflow-hidden rounded-xl bg-slate-200/80 dark:bg-white/10; }
+  .skeleton::after { content: ''; @apply absolute inset-0 -translate-x-full animate-shimmer bg-gradient-to-r from-transparent via-white/50 to-transparent dark:via-white/10; }
+  .input-base { @apply w-full rounded-xl border border-slate-200 bg-white px-3.5 py-2.5 text-sm font-medium text-slate-800 placeholder:text-slate-400 transition focus:border-secondary focus:outline-none focus:ring-2 focus:ring-secondary/30 dark:border-white/10 dark:bg-navy-700 dark:text-white; }
+  .hide-scrollbar { scrollbar-width: none; }
+  .hide-scrollbar::-webkit-scrollbar { display: none; }
+}
+
+.leaflet-container { font-family: inherit; border-radius: inherit; }
+.dark .leaflet-container:not(.satellite-map) .leaflet-tile-pane { filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.9); }
+.vehicle-pin { background: transparent; border: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+}
+
+@keyframes marqueeScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 32s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes gradientBorder {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.animated-gradient-border {
+  background: linear-gradient(90deg, #DC143C, #F4A300, #003893, #DC143C);
+  background-size: 250% 250%;
+  animation: gradientBorder 5s ease infinite;
+}
+
+.film-grain {
+  background-image: radial-gradient(rgba(15, 23, 42, 0.08) 1px, transparent 0);
+  background-size: 3px 3px;
+}
+
+.dark .film-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 0);
+}
