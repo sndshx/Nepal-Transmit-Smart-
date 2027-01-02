@@ -21,16 +21,3 @@ cd frontend
 npm install
 npm run dev
 ```
-
-Open `http://localhost:5173`.
-
-### Demo Accounts (OTP: `123456`)
-Use the **Demo Role Switcher** on `/login` to prefill any role:
-- **Passenger**: Sita Gurung (`+977 9812345678`) → `/app/home`
-- **Driver**: Ramesh Shrestha (`+977 9841234567`) → `/driver/dashboard`
-- **Operator**: Anita Tharu (`+977 9801122334`) → `/operator/dashboard`
-- **Admin**: Kamal Adhikari (`+977 9800000001`) → `/admin/dashboard`
-
-## Backend Implementation Plan
-
-The `/backend` folder contains the complete architecture scaffold (every file has a one-line purpose comment). See [`backend/README.md`](backend/README.md) for the planned REST endpoints, Socket.IO events, and database schema.
